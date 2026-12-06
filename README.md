@@ -41,7 +41,7 @@
   A few things about me:
   <ul>
     <li> :earth_americas: I am based near Washington, D.C.</li>
-    <li> :envelope: You can contact me on <a href="https://www.linkedin.com/in/matthew-at-psu/"> LinkedIn</a>, or at <a href="mailto:matthew.blake@blake-tech.com"> matthew.blake@blake-tech.com</a></li>
+    <li> :envelope: You can contact me on <a href="https://www.linkedin.com/in/m-blake/"> LinkedIn</a>, or at <a href="mailto:matthew.blake@blake-tech.com"> matthew.blake@blake-tech.com</a></li>
     <li> :rocket: I am currently working on <a href="https://github.com/bmattblake/personal-portfolio-frontend">my personal portfolio</a></li>
     <li> :link: Visit my website where I show off my projects at <a href="https://www.blake-tech.com">www.blake-tech.com</a></li>
   </ul>
